@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Study Productivity Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+```
+<h1>Study Productivity Predictor</h1>
+
+<form action="/predict" method="post">
+
+    Age:
+    <input type="number" name="age" required><br><br>
+
+    Occupation:
+    <select name="occupation">
+        <option value="0">Other</option>
+        <option value="1">Preparing for Competitive Exams</option>
+        <option value="2">School Student</option>
+        <option value="3">Undergraduate Student</option>
+        <option value="4">Working Professional</option>
+    </select><br><br>
+
+    Study Place:
+    <select name="studyplace">
+        <option value="0">Home</option>
+        <option value="1">Hostel</option>
+        <option value="2">Library</option>
+        <option value="3">Other</option>
+    </select><br><br>
+
+    Noise Level:
+    <select name="noiselevel">
+        <option value="0">Moderately Noisy</option>
+        <option value="1">Quiet</option>
+        <option value="2">Very Noisy</option>
+    </select><br><br>
+
+    Lighting:
+    <select name="lighting">
+        <option value="0">Bright</option>
+        <option value="1">Dim</option>
+        <option value="2">Normal</option>
+    </select><br><br>
+
+    Study Hours:
+    <input type="number" step="0.1" name="studyhours" required><br><br>
+
+    Sleep Hours:
+    <input type="number" step="0.1" name="sleephours" required><br><br>
+
+    Phone Hours:
+    <input type="number" step="0.1" name="phonehours" required><br><br>
+
+    Distraction:
+    <select name="distraction">
+        <option value="0">Frequently</option>
+        <option value="1">Never</option>
+        <option value="2">Rarely</option>
+        <option value="3">Sometimes</option>
+    </select><br><br>
+
+    <input type="submit" value="Predict">
+
+</form>
+
+{% if prediction_text %}
+    <h2>{{ prediction_text }}</h2>
+{% endif %}
+```
+
+</body>
+</html>

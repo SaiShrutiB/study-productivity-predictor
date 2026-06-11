@@ -1,0 +1,181 @@
+Age,Occupation,StudyPlace,NoiseLevel,Lighting,StudyHours,SleepHours,PhoneHours,Distraction,Productivity
+41,Other,Home,Quiet,Normal,2.0,7.0,2.0,Rarely,9
+15,School Student,Home,Quiet,Normal,2.0,7.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,6.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,3.0,7.0,5.0,Rarely,10
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,7.0,2.0,Frequently,7
+20,Undergraduate Student,Hostel,Moderately Noisy,Normal,2.0,6.0,3.0,Sometimes,8
+48,Other,Home,Quiet,Normal,5.0,7.0,1.0,Sometimes,10
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,6.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,5.0,4.0,Frequently,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,1.0,9.0,4.0,Frequently,7
+18,Undergraduate Student,Home,Quiet,Normal,1.0,6.0,3.0,Sometimes,6
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,6.0,4.0,Frequently,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,8.0,3.0,Sometimes,7
+18,Undergraduate Student,Hostel,Quiet,Normal,5.0,10.0,4.0,Never,8
+18,School Student,Home,Moderately Noisy,Normal,0.5,6.0,3.0,Frequently,5
+15,School Student,Home,Moderately Noisy,Bright,1.5,6.5,5.0,Rarely,8
+14,School Student,Home,Moderately Noisy,Normal,2.0,8.0,3.0,Frequently,5
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,5.0,7.0,Frequently,1
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,7.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,1.0,Sometimes,8
+18,Undergraduate Student,Library,Moderately Noisy,Normal,1.5,4.5,9.0,Frequently,1
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,12.0,8.0,Frequently,1
+18,Undergraduate Student,Hostel,Quiet,Normal,4.0,7.0,7.0,Frequently,7
+18,Preparing for Competitive Exams,Home,Quiet,Normal,10.0,7.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,7.0,5.0,Frequently,5
+18,Preparing for Competitive Exams,Home,Quiet,Dim,5.0,6.0,4.0,Frequently,6
+18,School Student,Hostel,Moderately Noisy,Normal,5.0,6.0,4.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,10.0,7.0,Sometimes,8
+19,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,5.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Very Noisy,Normal,0.5,8.0,4.0,Frequently,4
+18,Undergraduate Student,Other,Very Noisy,Normal,5.0,7.0,3.0,Sometimes,8
+15,School Student,Home,Moderately Noisy,Normal,3.5,7.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,4.0,8.0,4.0,Sometimes,7
+16,School Student,Home,Moderately Noisy,Normal,3.0,7.0,5.0,Frequently,1
+15,School Student,Home,Quiet,Normal,4.0,7.0,4.0,Frequently,7
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,3.0,7.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Bright,2.5,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,3.0,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,3.0,7.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,2.0,7.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,6.0,4.0,Frequently,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,8.0,5.0,Rarely,6
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.0,3.0,Rarely,8
+19,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,1.0,Frequently,6
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,8.0,3.0,Sometimes,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,7.0,2.0,Sometimes,5
+18,Undergraduate Student,Home,Quiet,Normal,7.0,6.0,4.0,Sometimes,6
+18,School Student,Home,Moderately Noisy,Normal,5.0,7.0,3.0,Rarely,8
+19,Undergraduate Student,Library,Moderately Noisy,Bright,6.0,8.0,1.0,Sometimes,8
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,2.0,5.0,4.0,Frequently,5
+18,Undergraduate Student,Hostel,Moderately Noisy,Normal,5.0,7.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,5.0,5.0,Sometimes,9
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.0,4.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,1.5,6.5,0.5,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,5.0,Frequently,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,6.0,5.0,Rarely,7
+27,Working Professional,Home,Quiet,Normal,3.0,6.5,2.0,Frequently,6
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,2.0,Rarely,10
+18,Undergraduate Student,Home,Quiet,Normal,3.0,9.0,5.0,Frequently,5
+17,School Student,Library,Quiet,Bright,5.0,7.0,2.0,Rarely,9
+42,Other,Home,Quiet,Normal,5.0,7.0,2.0,Rarely,9
+15,School Student,Home,Quiet,Normal,4.0,6.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,6.0,3.5,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,4.0,7.0,1.5,Rarely,10
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,4.0,5.0,Frequently,4
+20,Undergraduate Student,Hostel,Moderately Noisy,Normal,3.0,6.0,3.0,Sometimes,8
+48,Other,Home,Quiet,Normal,6.0,8.0,1.0,Sometimes,10
+18,Undergraduate Student,Home,Quiet,Normal,5.0,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,5.0,5.0,Frequently,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,1.0,9.0,4.0,Frequently,4
+18,Undergraduate Student,Home,Quiet,Normal,4.0,6.0,2.0,Sometimes,6
+18,Undergraduate Student,Home,Very Noisy,Normal,3.0,6.0,4.0,Frequently,5
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,8.0,3.0,Sometimes,7
+18,Undergraduate Student,Hostel,Quiet,Normal,5.0,9.0,2.0,Never,8
+18,School Student,Home,Moderately Noisy,Normal,0.5,5.0,3.0,Frequently,3
+15,School Student,Home,Moderately Noisy,Bright,5.0,7.0,3.0,Rarely,8
+14,School Student,Home,Moderately Noisy,Normal,2.0,8.0,3.5,Frequently,5
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,5.0,7.0,Frequently,1
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,7.0,3.0,Sometimes,9
+18,Undergraduate Student,Home,Quiet,Normal,4.0,6.0,1.0,Sometimes,8
+18,Undergraduate Student,Library,Moderately Noisy,Normal,2.0,4.5,9.0,Frequently,2
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,12.0,6.0,Frequently,1
+18,Undergraduate Student,Hostel,Quiet,Normal,4.0,7.0,7.0,Frequently,7
+18,Preparing for Competitive Exams,Home,Quiet,Normal,10.0,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,5.5,5.0,Frequently,3
+18,Preparing for Competitive Exams,Home,Quiet,Dim,1.5,6.0,4.0,Frequently,4
+18,School Student,Hostel,Moderately Noisy,Normal,5.0,6.5,4.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,10.0,2.0,Sometimes,8
+19,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,5.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Very Noisy,Normal,2.5,8.0,4.0,Frequently,4
+18,Undergraduate Student,Other,Very Noisy,Normal,5.0,7.0,1.5,Rarely,8
+15,School Student,Home,Moderately Noisy,Normal,3.5,7.5,2.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,4.0,8.0,2.0,Sometimes,9
+16,School Student,Home,Moderately Noisy,Normal,3.0,7.0,5.5,Frequently,2
+15,School Student,Home,Quiet,Normal,4.0,7.0,4.5,Frequently,4
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,6.0,7.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Bright,4.5,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,4.0,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,6.0,7.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,7.5,3.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,6.0,4.0,Frequently,2
+19,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,8.0,2.0,Rarely,9
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.0,1.5,Rarely,8
+19,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,3.0,Frequently,4
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,8.0,3.0,Sometimes,6
+19,Undergraduate Student,Home,Moderately Noisy,Normal,3.5,7.0,2.0,Sometimes,5
+18,Undergraduate Student,Home,Quiet,Normal,7.0,6.5,4.0,Sometimes,6
+18,School Student,Home,Moderately Noisy,Normal,5.0,8.0,3.0,Rarely,8
+19,Undergraduate Student,Library,Moderately Noisy,Bright,6.0,8.0,1.0,Sometimes,9
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,2.0,5.5,4.0,Frequently,5
+18,Undergraduate Student,Hostel,Moderately Noisy,Normal,5.0,7.0,2.5,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,5.0,5.0,Sometimes,9
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.0,4.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,6.5,0.5,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,5.0,Frequently,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,7.0,2.0,Rarely,8
+27,Working Professional,Home,Quiet,Normal,3.0,6.5,2.0,Frequently,6
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,1.5,Rarely,10
+18,Undergraduate Student,Home,Quiet,Normal,3.0,9.0,5.0,Frequently,5
+17,School Student,Library,Quiet,Bright,5.0,7.5,2.0,Rarely,9
+41,Other,Home,Quiet,Normal,3.0,7.0,2.0,Rarely,9
+15,School Student,Home,Quiet,Normal,2.0,7.0,2.0,Sometimes,6
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,6.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,3.0,7.0,0.5,Rarely,10
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,7.0,5.0,Frequently,7
+20,Undergraduate Student,Hostel,Moderately Noisy,Normal,2.0,6.0,2.5,Sometimes,8
+48,Other,Home,Quiet,Normal,5.5,7.0,1.0,Never,10
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,6.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,5.0,4.0,Frequently,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,1.0,9.5,4.0,Frequently,7
+18,Undergraduate Student,Home,Quiet,Normal,1.0,6.0,3.0,Sometimes,6
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,6.0,4.0,Frequently,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,8.0,3.0,Sometimes,7
+18,Undergraduate Student,Hostel,Quiet,Normal,5.0,10.0,4.0,Never,9
+18,School Student,Home,Moderately Noisy,Normal,0.5,6.0,3.0,Frequently,5
+15,School Student,Home,Moderately Noisy,Bright,1.5,6.5,5.0,Rarely,8
+14,School Student,Home,Moderately Noisy,Normal,2.0,8.0,3.0,Frequently,5
+18,Undergraduate Student,Home,Very Noisy,Normal,2.0,5.0,7.0,Frequently,1
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,7.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,1.0,Sometimes,8
+18,Undergraduate Student,Library,Moderately Noisy,Normal,1.5,4.5,9.0,Frequently,1
+18,Undergraduate Student,Home,Very Noisy,Normal,1.5,12.0,8.0,Frequently,1
+18,Undergraduate Student,Hostel,Quiet,Normal,4.0,7.0,7.0,Frequently,7
+18,Preparing for Competitive Exams,Home,Quiet,Normal,10.0,7.0,0.5,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,7.0,5.0,Frequently,5
+18,Preparing for Competitive Exams,Home,Quiet,Dim,5.0,6.0,4.0,Frequently,6
+18,School Student,Hostel,Moderately Noisy,Normal,5.0,6.0,4.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,10.0,7.0,Frequently,7
+19,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,5.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Very Noisy,Normal,0.5,8.0,4.0,Frequently,4
+18,Undergraduate Student,Other,Very Noisy,Normal,5.0,7.0,3.0,Sometimes,8
+15,School Student,Home,Moderately Noisy,Normal,4.0,7.0,2.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,4.0,8.0,4.0,Sometimes,7
+16,School Student,Home,Moderately Noisy,Normal,3.0,7.0,5.0,Frequently,1
+15,School Student,Home,Quiet,Normal,4.0,5.5,4.0,Frequently,7
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,3.0,7.0,0.5,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Bright,2.5,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,3.0,7.5,2.0,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,3.0,7.0,3.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,2.0,7.0,0.5,Sometimes,8
+18,Undergraduate Student,Home,Quiet,Normal,1.0,5.0,4.0,Frequently,5
+19,Undergraduate Student,Home,Moderately Noisy,Normal,5.0,8.0,5.0,Frequently,6
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.5,3.0,Rarely,8
+19,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,1.0,Sometimes,7
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,8.0,3.0,Sometimes,8
+19,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,7.0,2.0,Sometimes,5
+18,Undergraduate Student,Home,Quiet,Normal,7.0,6.0,4.0,Sometimes,6
+18,School Student,Home,Moderately Noisy,Normal,5.0,7.0,0.5,Rarely,8
+19,Undergraduate Student,Library,Moderately Noisy,Bright,6.0,8.0,1.0,Sometimes,8
+18,Undergraduate Student,Hostel,Moderately Noisy,Bright,2.0,5.0,4.0,Frequently,5
+18,Undergraduate Student,Hostel,Moderately Noisy,Normal,5.0,9.0,3.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Bright,5.0,5.0,1.0,Sometimes,9
+18,Undergraduate Student,Home,Moderately Noisy,Normal,6.0,8.0,2.0,Sometimes,8
+18,Undergraduate Student,Home,Moderately Noisy,Normal,3.0,6.5,0.5,Sometimes,7
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,5.0,Frequently,4
+18,Undergraduate Student,Home,Moderately Noisy,Normal,2.0,6.0,5.0,Rarely,7
+27,Working Professional,Home,Quiet,Normal,3.0,6.5,3.5,Frequently,5
+18,Undergraduate Student,Home,Quiet,Normal,3.0,8.0,2.0,Rarely,10
+18,Undergraduate Student,Home,Quiet,Normal,3.0,6.0,5.0,Frequently,5
+17,School Student,Library,Quiet,Bright,5.0,7.0,1.5,Rarely,9
